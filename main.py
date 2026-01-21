@@ -3,11 +3,11 @@ import pickle
 import pandas as pd
 
 # Load the logistic regression model
-with open('/content/logistic_regression_model.pkl', 'rb') as file:
+with open('logistic_regression_model.pkl', 'rb') as file:
     model = pickle.load(file)
 
 # Load the label encoder
-with open('/content/label_encoder.pkl', 'rb') as file:
+with open('label_encoder.pkl', 'rb') as file:
     label_encoder = pickle.load(file)
 
 st.title('Crop Recommendation App')
